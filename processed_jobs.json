@@ -1,0 +1,3234 @@
+[
+  {
+    "id": -1,
+    "title": "Engineering Manager",
+    "skills": [
+      "aws",
+      "agile",
+      "machine learning",
+      "kubernetes",
+      "mongodb",
+      "ruby"
+    ],
+    "salary": "$151k-$291k",
+    "source": "dataset",
+    "original_index": 0
+  },
+  {
+    "id": -2,
+    "title": "Engineering Manager",
+    "skills": [
+      "java",
+      "agile",
+      "git",
+      "sql",
+      "ruby",
+      "go"
+    ],
+    "salary": "$156k-$280k",
+    "source": "dataset",
+    "original_index": 1
+  },
+  {
+    "id": -3,
+    "title": "Engineering Manager",
+    "skills": [
+      "aws",
+      "python",
+      "kubernetes",
+      "git"
+    ],
+    "salary": "$152k-$280k",
+    "source": "dataset",
+    "original_index": 2
+  },
+  {
+    "id": -4,
+    "title": "Lead Engineer",
+    "skills": [
+      "agile",
+      "git",
+      "docker",
+      "rest apis",
+      "typescript"
+    ],
+    "salary": "$151k-$253k",
+    "source": "dataset",
+    "original_index": 3
+  },
+  {
+    "id": -5,
+    "title": "Senior Software Engineer",
+    "skills": [
+      "agile",
+      "ruby",
+      "docker",
+      "git",
+      "javascript"
+    ],
+    "salary": "$148k-$252k",
+    "source": "dataset",
+    "original_index": 4
+  },
+  {
+    "id": -6,
+    "title": "Senior Software Engineer",
+    "skills": [
+      "ci/cd",
+      "python",
+      "kubernetes",
+      "javascript",
+      "sql",
+      "docker",
+      "machine learning"
+    ],
+    "salary": "$147k-$248k",
+    "source": "dataset",
+    "original_index": 5
+  },
+  {
+    "id": -7,
+    "title": "Senior Data Scientist",
+    "skills": [
+      "machine learning",
+      "typescript",
+      "node.js",
+      "docker",
+      "python",
+      "rest apis",
+      "ci/cd"
+    ],
+    "salary": "$149k-$244k",
+    "source": "dataset",
+    "original_index": 6
+  },
+  {
+    "id": -8,
+    "title": "Lead Engineer",
+    "skills": [
+      "java",
+      "python",
+      "machine learning"
+    ],
+    "salary": "$133k-$258k",
+    "source": "dataset",
+    "original_index": 7
+  },
+  {
+    "id": -9,
+    "title": "Lead Engineer",
+    "skills": [
+      "typescript",
+      "kubernetes",
+      "aws",
+      "javascript",
+      "go"
+    ],
+    "salary": "$138k-$242k",
+    "source": "dataset",
+    "original_index": 8
+  },
+  {
+    "id": -10,
+    "title": "Project Manager",
+    "skills": [
+      "typescript",
+      "java",
+      "javascript",
+      "kubernetes",
+      "go"
+    ],
+    "salary": "$133k-$237k",
+    "source": "dataset",
+    "original_index": 9
+  },
+  {
+    "id": -11,
+    "title": "Product Manager",
+    "skills": [
+      "machine learning",
+      "mongodb",
+      "python",
+      "rest apis",
+      "aws",
+      "react",
+      "node.js"
+    ],
+    "salary": "$134k-$233k",
+    "source": "dataset",
+    "original_index": 10
+  },
+  {
+    "id": -12,
+    "title": "Product Manager",
+    "skills": [
+      "javascript",
+      "machine learning",
+      "kubernetes",
+      "tensorflow"
+    ],
+    "salary": "$133k-$232k",
+    "source": "dataset",
+    "original_index": 11
+  },
+  {
+    "id": -13,
+    "title": "Project Manager",
+    "skills": [
+      "java",
+      "ci/cd",
+      "typescript"
+    ],
+    "salary": "$124k-$235k",
+    "source": "dataset",
+    "original_index": 12
+  },
+  {
+    "id": -14,
+    "title": "Product Manager",
+    "skills": [
+      "aws",
+      "react",
+      "docker",
+      "java",
+      "kubernetes"
+    ],
+    "salary": "$130k-$228k",
+    "source": "dataset",
+    "original_index": 13
+  },
+  {
+    "id": -15,
+    "title": "Engineering Manager",
+    "skills": [
+      "aws",
+      "machine learning",
+      "sql",
+      "go",
+      "typescript"
+    ],
+    "salary": "$124k-$232k",
+    "source": "dataset",
+    "original_index": 14
+  },
+  {
+    "id": -16,
+    "title": "Engineering Manager",
+    "skills": [
+      "aws",
+      "go",
+      "machine learning",
+      "git",
+      "ruby"
+    ],
+    "salary": "$112k-$233k",
+    "source": "dataset",
+    "original_index": 15
+  },
+  {
+    "id": -17,
+    "title": "Engineering Manager",
+    "skills": [
+      "go",
+      "sql",
+      "aws",
+      "java",
+      "react"
+    ],
+    "salary": "$112k-$224k",
+    "source": "dataset",
+    "original_index": 16
+  },
+  {
+    "id": -18,
+    "title": "Engineering Manager",
+    "skills": [
+      "docker",
+      "agile",
+      "tensorflow",
+      "aws",
+      "python",
+      "ci/cd"
+    ],
+    "salary": "$125k-$210k",
+    "source": "dataset",
+    "original_index": 17
+  },
+  {
+    "id": -19,
+    "title": "Technical Lead",
+    "skills": [
+      "node.js",
+      "agile",
+      "java"
+    ],
+    "salary": "$125k-$209k",
+    "source": "dataset",
+    "original_index": 18
+  },
+  {
+    "id": -20,
+    "title": "Engineering Manager",
+    "skills": [
+      "react",
+      "rest apis",
+      "java",
+      "docker",
+      "typescript",
+      "machine learning"
+    ],
+    "salary": "$116k-$216k",
+    "source": "dataset",
+    "original_index": 19
+  },
+  {
+    "id": -21,
+    "title": "Engineering Manager",
+    "skills": [
+      "tensorflow",
+      "ci/cd",
+      "python",
+      "typescript",
+      "java",
+      "go",
+      "sql"
+    ],
+    "salary": "$111k-$214k",
+    "source": "dataset",
+    "original_index": 20
+  },
+  {
+    "id": -22,
+    "title": "Senior Software Engineer",
+    "skills": [
+      "docker",
+      "mongodb",
+      "rest apis",
+      "go",
+      "python",
+      "git"
+    ],
+    "salary": "$115k-$203k",
+    "source": "dataset",
+    "original_index": 21
+  },
+  {
+    "id": -23,
+    "title": "Senior Software Engineer",
+    "skills": [
+      "python",
+      "typescript",
+      "node.js",
+      "tensorflow"
+    ],
+    "salary": "$119k-$199k",
+    "source": "dataset",
+    "original_index": 22
+  },
+  {
+    "id": -24,
+    "title": "Senior Data Scientist",
+    "skills": [
+      "ruby",
+      "react",
+      "node.js"
+    ],
+    "salary": "$119k-$200k",
+    "source": "dataset",
+    "original_index": 23
+  },
+  {
+    "id": -25,
+    "title": "Lead Engineer",
+    "skills": [
+      "javascript",
+      "java",
+      "mongodb"
+    ],
+    "salary": "$114k-$204k",
+    "source": "dataset",
+    "original_index": 24
+  },
+  {
+    "id": -26,
+    "title": "Senior Data Scientist",
+    "skills": [
+      "sql",
+      "kubernetes",
+      "react",
+      "machine learning",
+      "python",
+      "agile",
+      "java"
+    ],
+    "salary": "$118k-$197k",
+    "source": "dataset",
+    "original_index": 25
+  },
+  {
+    "id": -27,
+    "title": "Lead Engineer",
+    "skills": [
+      "git",
+      "aws",
+      "javascript",
+      "machine learning",
+      "python",
+      "ci/cd"
+    ],
+    "salary": "$115k-$199k",
+    "source": "dataset",
+    "original_index": 26
+  },
+  {
+    "id": -28,
+    "title": "Technical Lead",
+    "skills": [
+      "typescript",
+      "python",
+      "machine learning",
+      "javascript",
+      "react"
+    ],
+    "salary": "$108k-$206k",
+    "source": "dataset",
+    "original_index": 27
+  },
+  {
+    "id": -29,
+    "title": "Senior Data Scientist",
+    "skills": [
+      "git",
+      "java",
+      "ci/cd",
+      "rest apis",
+      "python",
+      "kubernetes",
+      "go"
+    ],
+    "salary": "$115k-$197k",
+    "source": "dataset",
+    "original_index": 28
+  },
+  {
+    "id": -30,
+    "title": "Lead Engineer",
+    "skills": [
+      "javascript",
+      "ci/cd",
+      "java",
+      "rest apis",
+      "docker"
+    ],
+    "salary": "$114k-$197k",
+    "source": "dataset",
+    "original_index": 29
+  },
+  {
+    "id": -31,
+    "title": "Lead Engineer",
+    "skills": [
+      "machine learning",
+      "node.js",
+      "ci/cd"
+    ],
+    "salary": "$118k-$191k",
+    "source": "dataset",
+    "original_index": 30
+  },
+  {
+    "id": -32,
+    "title": "Data Scientist",
+    "skills": [
+      "rest apis",
+      "ci/cd",
+      "python"
+    ],
+    "salary": "$113k-$196k",
+    "source": "dataset",
+    "original_index": 31
+  },
+  {
+    "id": -33,
+    "title": "Senior Software Engineer",
+    "skills": [
+      "aws",
+      "ci/cd",
+      "rest apis",
+      "machine learning",
+      "mongodb",
+      "agile",
+      "react"
+    ],
+    "salary": "$111k-$197k",
+    "source": "dataset",
+    "original_index": 32
+  },
+  {
+    "id": -34,
+    "title": "Senior Data Scientist",
+    "skills": [
+      "machine learning",
+      "node.js",
+      "go",
+      "react",
+      "git",
+      "rest apis",
+      "ci/cd"
+    ],
+    "salary": "$118k-$189k",
+    "source": "dataset",
+    "original_index": 33
+  },
+  {
+    "id": -35,
+    "title": "Senior Software Engineer",
+    "skills": [
+      "kubernetes",
+      "go",
+      "javascript",
+      "mongodb",
+      "node.js",
+      "machine learning"
+    ],
+    "salary": "$116k-$190k",
+    "source": "dataset",
+    "original_index": 34
+  },
+  {
+    "id": -36,
+    "title": "Senior Software Engineer",
+    "skills": [
+      "mongodb",
+      "typescript",
+      "java"
+    ],
+    "salary": "$106k-$200k",
+    "source": "dataset",
+    "original_index": 35
+  },
+  {
+    "id": -37,
+    "title": "Senior Software Engineer",
+    "skills": [
+      "java",
+      "agile",
+      "ci/cd",
+      "javascript",
+      "aws"
+    ],
+    "salary": "$106k-$199k",
+    "source": "dataset",
+    "original_index": 36
+  },
+  {
+    "id": -38,
+    "title": "Senior Software Engineer",
+    "skills": [
+      "typescript",
+      "node.js",
+      "tensorflow",
+      "go",
+      "rest apis",
+      "react",
+      "python"
+    ],
+    "salary": "$105k-$199k",
+    "source": "dataset",
+    "original_index": 37
+  },
+  {
+    "id": -39,
+    "title": "Senior Software Engineer",
+    "skills": [
+      "ci/cd",
+      "git",
+      "javascript"
+    ],
+    "salary": "$107k-$195k",
+    "source": "dataset",
+    "original_index": 38
+  },
+  {
+    "id": -40,
+    "title": "Technical Lead",
+    "skills": [
+      "kubernetes",
+      "sql",
+      "rest apis",
+      "tensorflow",
+      "mongodb"
+    ],
+    "salary": "$107k-$194k",
+    "source": "dataset",
+    "original_index": 39
+  },
+  {
+    "id": -41,
+    "title": "Lead Engineer",
+    "skills": [
+      "mongodb",
+      "aws",
+      "python",
+      "machine learning",
+      "kubernetes",
+      "javascript"
+    ],
+    "salary": "$103k-$197k",
+    "source": "dataset",
+    "original_index": 40
+  },
+  {
+    "id": -42,
+    "title": "Product Manager",
+    "skills": [
+      "sql",
+      "tensorflow",
+      "mongodb",
+      "rest apis",
+      "docker",
+      "node.js"
+    ],
+    "salary": "$107k-$193k",
+    "source": "dataset",
+    "original_index": 41
+  },
+  {
+    "id": -43,
+    "title": "Technical Lead",
+    "skills": [
+      "sql",
+      "tensorflow",
+      "node.js",
+      "git",
+      "aws"
+    ],
+    "salary": "$109k-$190k",
+    "source": "dataset",
+    "original_index": 42
+  },
+  {
+    "id": -44,
+    "title": "Frontend Developer",
+    "skills": [
+      "typescript",
+      "javascript",
+      "sql",
+      "machine learning",
+      "docker"
+    ],
+    "salary": "$107k-$192k",
+    "source": "dataset",
+    "original_index": 43
+  },
+  {
+    "id": -45,
+    "title": "Senior Android Engineer",
+    "skills": [],
+    "salary": "$110k-$190k",
+    "source": "dataset",
+    "original_index": 44
+  },
+  {
+    "id": -46,
+    "title": "Staff Data Platform Engineer (f/m/d)",
+    "skills": [],
+    "salary": "$110k-$190k",
+    "source": "dataset",
+    "original_index": 45
+  },
+  {
+    "id": -47,
+    "title": "Senior Solutions Architect",
+    "skills": [],
+    "salary": "$110k-$190k",
+    "source": "dataset",
+    "original_index": 46
+  },
+  {
+    "id": -48,
+    "title": "Product Manager",
+    "skills": [
+      "java",
+      "ruby",
+      "agile",
+      "aws"
+    ],
+    "salary": "$105k-$193k",
+    "source": "dataset",
+    "original_index": 47
+  },
+  {
+    "id": -49,
+    "title": "Solutions Architect",
+    "skills": [
+      "aws",
+      "go",
+      "javascript",
+      "docker",
+      "machine learning"
+    ],
+    "salary": "$109k-$189k",
+    "source": "dataset",
+    "original_index": 48
+  },
+  {
+    "id": -50,
+    "title": "Software Engineer",
+    "skills": [
+      "aws",
+      "typescript",
+      "mongodb",
+      "react",
+      "ruby",
+      "sql",
+      "ci/cd"
+    ],
+    "salary": "$104k-$193k",
+    "source": "dataset",
+    "original_index": 49
+  },
+  {
+    "id": -51,
+    "title": "Backend Developer",
+    "skills": [
+      "kubernetes",
+      "docker",
+      "java",
+      "tensorflow",
+      "python",
+      "sql",
+      "git"
+    ],
+    "salary": "$103k-$194k",
+    "source": "dataset",
+    "original_index": 50
+  },
+  {
+    "id": -52,
+    "title": "Senior Software Engineer",
+    "skills": [
+      "react",
+      "rest apis",
+      "ci/cd",
+      "java",
+      "sql",
+      "aws"
+    ],
+    "salary": "$102k-$195k",
+    "source": "dataset",
+    "original_index": 51
+  },
+  {
+    "id": -53,
+    "title": "QA Engineer",
+    "skills": [
+      "javascript",
+      "react",
+      "git",
+      "docker",
+      "aws",
+      "ruby",
+      "typescript"
+    ],
+    "salary": "$111k-$186k",
+    "source": "dataset",
+    "original_index": 52
+  },
+  {
+    "id": -54,
+    "title": "Project Manager",
+    "skills": [
+      "typescript",
+      "git",
+      "javascript",
+      "react",
+      "kubernetes",
+      "aws",
+      "node.js"
+    ],
+    "salary": "$103k-$194k",
+    "source": "dataset",
+    "original_index": 53
+  },
+  {
+    "id": -55,
+    "title": "Product Manager",
+    "skills": [
+      "javascript",
+      "go",
+      "ci/cd",
+      "machine learning"
+    ],
+    "salary": "$106k-$190k",
+    "source": "dataset",
+    "original_index": 54
+  },
+  {
+    "id": -56,
+    "title": "Backend Developer",
+    "skills": [
+      "java",
+      "docker",
+      "aws",
+      "go",
+      "git",
+      "typescript",
+      "node.js"
+    ],
+    "salary": "$111k-$185k",
+    "source": "dataset",
+    "original_index": 55
+  },
+  {
+    "id": -57,
+    "title": "Senior Software Engineer",
+    "skills": [
+      "machine learning",
+      "docker",
+      "java",
+      "agile",
+      "react",
+      "sql"
+    ],
+    "salary": "$104k-$192k",
+    "source": "dataset",
+    "original_index": 56
+  },
+  {
+    "id": -58,
+    "title": "Project Manager",
+    "skills": [
+      "javascript",
+      "go",
+      "ruby",
+      "git",
+      "tensorflow",
+      "rest apis"
+    ],
+    "salary": "$109k-$185k",
+    "source": "dataset",
+    "original_index": 57
+  },
+  {
+    "id": -59,
+    "title": "Project Manager",
+    "skills": [
+      "agile",
+      "sql",
+      "tensorflow",
+      "machine learning"
+    ],
+    "salary": "$106k-$188k",
+    "source": "dataset",
+    "original_index": 58
+  },
+  {
+    "id": -60,
+    "title": "Software Engineer",
+    "skills": [
+      "node.js",
+      "tensorflow",
+      "ci/cd",
+      "rest apis"
+    ],
+    "salary": "$113k-$181k",
+    "source": "dataset",
+    "original_index": 59
+  },
+  {
+    "id": -61,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "ci/cd",
+      "go",
+      "rest apis",
+      "typescript",
+      "node.js"
+    ],
+    "salary": "$103k-$190k",
+    "source": "dataset",
+    "original_index": 60
+  },
+  {
+    "id": -62,
+    "title": "Project Manager",
+    "skills": [
+      "machine learning",
+      "aws",
+      "kubernetes",
+      "docker",
+      "sql",
+      "ruby"
+    ],
+    "salary": "$99k-$194k",
+    "source": "dataset",
+    "original_index": 61
+  },
+  {
+    "id": -63,
+    "title": "Senior Data Scientist",
+    "skills": [
+      "javascript",
+      "git",
+      "sql",
+      "kubernetes"
+    ],
+    "salary": "$110k-$184k",
+    "source": "dataset",
+    "original_index": 62
+  },
+  {
+    "id": -64,
+    "title": "DevOps Engineer",
+    "skills": [
+      "python",
+      "rest apis",
+      "go",
+      "java"
+    ],
+    "salary": "$112k-$181k",
+    "source": "dataset",
+    "original_index": 63
+  },
+  {
+    "id": -65,
+    "title": "Frontend Developer",
+    "skills": [
+      "java",
+      "ruby",
+      "node.js"
+    ],
+    "salary": "$97k-$196k",
+    "source": "dataset",
+    "original_index": 64
+  },
+  {
+    "id": -66,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "agile",
+      "rest apis",
+      "aws",
+      "git",
+      "machine learning",
+      "ci/cd"
+    ],
+    "salary": "$106k-$186k",
+    "source": "dataset",
+    "original_index": 65
+  },
+  {
+    "id": -67,
+    "title": "Backend Developer",
+    "skills": [
+      "java",
+      "rest apis",
+      "python",
+      "javascript"
+    ],
+    "salary": "$103k-$188k",
+    "source": "dataset",
+    "original_index": 66
+  },
+  {
+    "id": -68,
+    "title": "Data Scientist",
+    "skills": [
+      "aws",
+      "sql",
+      "agile",
+      "ruby",
+      "git",
+      "javascript"
+    ],
+    "salary": "$104k-$187k",
+    "source": "dataset",
+    "original_index": 67
+  },
+  {
+    "id": -69,
+    "title": "DevOps Engineer",
+    "skills": [
+      "ruby",
+      "mongodb",
+      "javascript",
+      "ci/cd",
+      "machine learning",
+      "rest apis",
+      "git"
+    ],
+    "salary": "$103k-$186k",
+    "source": "dataset",
+    "original_index": 68
+  },
+  {
+    "id": -70,
+    "title": "Product Manager",
+    "skills": [
+      "python",
+      "aws",
+      "java",
+      "machine learning",
+      "go",
+      "docker"
+    ],
+    "salary": "$108k-$181k",
+    "source": "dataset",
+    "original_index": 69
+  },
+  {
+    "id": -71,
+    "title": "Project Manager",
+    "skills": [
+      "machine learning",
+      "javascript",
+      "kubernetes"
+    ],
+    "salary": "$109k-$180k",
+    "source": "dataset",
+    "original_index": 70
+  },
+  {
+    "id": -72,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "ruby",
+      "aws",
+      "sql",
+      "tensorflow"
+    ],
+    "salary": "$107k-$181k",
+    "source": "dataset",
+    "original_index": 71
+  },
+  {
+    "id": -73,
+    "title": "Solutions Architect",
+    "skills": [
+      "javascript",
+      "agile",
+      "kubernetes",
+      "react"
+    ],
+    "salary": "$106k-$182k",
+    "source": "dataset",
+    "original_index": 72
+  },
+  {
+    "id": -74,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "typescript",
+      "kubernetes",
+      "go",
+      "git",
+      "sql",
+      "node.js",
+      "tensorflow"
+    ],
+    "salary": "$112k-$176k",
+    "source": "dataset",
+    "original_index": 73
+  },
+  {
+    "id": -75,
+    "title": "Software Engineer",
+    "skills": [
+      "ruby",
+      "rest apis",
+      "aws",
+      "ci/cd",
+      "typescript",
+      "agile",
+      "javascript"
+    ],
+    "salary": "$105k-$182k",
+    "source": "dataset",
+    "original_index": 74
+  },
+  {
+    "id": -76,
+    "title": "Frontend Developer",
+    "skills": [
+      "go",
+      "mongodb",
+      "ci/cd",
+      "machine learning",
+      "agile",
+      "java"
+    ],
+    "salary": "$109k-$178k",
+    "source": "dataset",
+    "original_index": 75
+  },
+  {
+    "id": -77,
+    "title": "Security Engineer",
+    "skills": [
+      "node.js",
+      "tensorflow",
+      "typescript",
+      "sql"
+    ],
+    "salary": "$100k-$187k",
+    "source": "dataset",
+    "original_index": 76
+  },
+  {
+    "id": -78,
+    "title": "Lead Engineer",
+    "skills": [
+      "agile",
+      "machine learning",
+      "python",
+      "react"
+    ],
+    "salary": "$102k-$184k",
+    "source": "dataset",
+    "original_index": 77
+  },
+  {
+    "id": -79,
+    "title": "Product Manager",
+    "skills": [
+      "aws",
+      "mongodb",
+      "typescript"
+    ],
+    "salary": "$102k-$181k",
+    "source": "dataset",
+    "original_index": 78
+  },
+  {
+    "id": -80,
+    "title": "Project Manager",
+    "skills": [
+      "javascript",
+      "rest apis",
+      "machine learning",
+      "react"
+    ],
+    "salary": "$100k-$183k",
+    "source": "dataset",
+    "original_index": 79
+  },
+  {
+    "id": -81,
+    "title": "Software Engineer",
+    "skills": [
+      "node.js",
+      "machine learning",
+      "sql",
+      "docker",
+      "go"
+    ],
+    "salary": "$96k-$187k",
+    "source": "dataset",
+    "original_index": 80
+  },
+  {
+    "id": -82,
+    "title": "Solutions Architect",
+    "skills": [
+      "mongodb",
+      "react",
+      "tensorflow"
+    ],
+    "salary": "$110k-$173k",
+    "source": "dataset",
+    "original_index": 81
+  },
+  {
+    "id": -83,
+    "title": "Frontend Developer",
+    "skills": [
+      "git",
+      "mongodb",
+      "go",
+      "agile",
+      "react",
+      "ruby",
+      "machine learning"
+    ],
+    "salary": "$95k-$185k",
+    "source": "dataset",
+    "original_index": 82
+  },
+  {
+    "id": -84,
+    "title": "Project Manager",
+    "skills": [
+      "tensorflow",
+      "git",
+      "machine learning",
+      "python"
+    ],
+    "salary": "$98k-$182k",
+    "source": "dataset",
+    "original_index": 83
+  },
+  {
+    "id": -85,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "sql",
+      "aws",
+      "rest apis",
+      "kubernetes",
+      "machine learning"
+    ],
+    "salary": "$98k-$181k",
+    "source": "dataset",
+    "original_index": 84
+  },
+  {
+    "id": -86,
+    "title": "Marketing/Sales Manager (m/w/d)",
+    "skills": [],
+    "salary": "$100k-$180k",
+    "source": "dataset",
+    "original_index": 85
+  },
+  {
+    "id": -87,
+    "title": "SEO Account Manager:in (m/w/d)",
+    "skills": [],
+    "salary": "$100k-$180k",
+    "source": "dataset",
+    "original_index": 86
+  },
+  {
+    "id": -88,
+    "title": "Talent Acquisition Manager:in",
+    "skills": [],
+    "salary": "$100k-$180k",
+    "source": "dataset",
+    "original_index": 87
+  },
+  {
+    "id": -89,
+    "title": "Account Manager",
+    "skills": [],
+    "salary": "$100k-$180k",
+    "source": "dataset",
+    "original_index": 88
+  },
+  {
+    "id": -90,
+    "title": "Technical Account Manager - DACH",
+    "skills": [],
+    "salary": "$100k-$180k",
+    "source": "dataset",
+    "original_index": 89
+  },
+  {
+    "id": -91,
+    "title": "Technical Account Manager - DACH",
+    "skills": [],
+    "salary": "$100k-$180k",
+    "source": "dataset",
+    "original_index": 90
+  },
+  {
+    "id": -92,
+    "title": "Strategic Procurement Manager (m/w/d)",
+    "skills": [],
+    "salary": "$100k-$180k",
+    "source": "dataset",
+    "original_index": 91
+  },
+  {
+    "id": -93,
+    "title": "Marketplace & E-Commerce Manager (m/w/d)",
+    "skills": [],
+    "salary": "$100k-$180k",
+    "source": "dataset",
+    "original_index": 92
+  },
+  {
+    "id": -94,
+    "title": "Account Manager",
+    "skills": [],
+    "salary": "$100k-$180k",
+    "source": "dataset",
+    "original_index": 93
+  },
+  {
+    "id": -95,
+    "title": "Account Manager",
+    "skills": [],
+    "salary": "$100k-$180k",
+    "source": "dataset",
+    "original_index": 94
+  },
+  {
+    "id": -96,
+    "title": "Social Media & Community Manager:in (m/w/d)",
+    "skills": [],
+    "salary": "$100k-$180k",
+    "source": "dataset",
+    "original_index": 95
+  },
+  {
+    "id": -97,
+    "title": "Regional Restaurant Marketing Manager (North and East)",
+    "skills": [],
+    "salary": "$100k-$180k",
+    "source": "dataset",
+    "original_index": 96
+  },
+  {
+    "id": -98,
+    "title": "Project Manager",
+    "skills": [
+      "python",
+      "java",
+      "tensorflow",
+      "git",
+      "go",
+      "ci/cd",
+      "javascript"
+    ],
+    "salary": "$95k-$182k",
+    "source": "dataset",
+    "original_index": 97
+  },
+  {
+    "id": -99,
+    "title": "QA Engineer",
+    "skills": [
+      "python",
+      "mongodb",
+      "machine learning",
+      "node.js",
+      "javascript",
+      "ruby"
+    ],
+    "salary": "$100k-$174k",
+    "source": "dataset",
+    "original_index": 98
+  },
+  {
+    "id": -100,
+    "title": "QA Engineer",
+    "skills": [
+      "git",
+      "typescript",
+      "go"
+    ],
+    "salary": "$94k-$179k",
+    "source": "dataset",
+    "original_index": 99
+  },
+  {
+    "id": -101,
+    "title": "Security Engineer",
+    "skills": [
+      "git",
+      "ruby",
+      "machine learning",
+      "kubernetes",
+      "agile",
+      "sql"
+    ],
+    "salary": "$98k-$176k",
+    "source": "dataset",
+    "original_index": 100
+  },
+  {
+    "id": -102,
+    "title": "Product Manager",
+    "skills": [
+      "machine learning",
+      "git",
+      "rest apis",
+      "node.js"
+    ],
+    "salary": "$97k-$171k",
+    "source": "dataset",
+    "original_index": 101
+  },
+  {
+    "id": -103,
+    "title": "Technical Lead",
+    "skills": [
+      "agile",
+      "go",
+      "node.js"
+    ],
+    "salary": "$98k-$156k",
+    "source": "dataset",
+    "original_index": 102
+  },
+  {
+    "id": -104,
+    "title": "Technical Lead",
+    "skills": [
+      "java",
+      "go",
+      "javascript",
+      "python",
+      "agile"
+    ],
+    "salary": "$87k-$161k",
+    "source": "dataset",
+    "original_index": 103
+  },
+  {
+    "id": -105,
+    "title": "Technical Lead",
+    "skills": [
+      "tensorflow",
+      "agile",
+      "javascript",
+      "ruby",
+      "docker",
+      "node.js",
+      "git"
+    ],
+    "salary": "$95k-$151k",
+    "source": "dataset",
+    "original_index": 104
+  },
+  {
+    "id": -106,
+    "title": "Technical Lead",
+    "skills": [
+      "ruby",
+      "javascript",
+      "tensorflow",
+      "docker",
+      "typescript",
+      "react",
+      "ci/cd"
+    ],
+    "salary": "$94k-$151k",
+    "source": "dataset",
+    "original_index": 105
+  },
+  {
+    "id": -107,
+    "title": "Software Engineer",
+    "skills": [
+      "ruby",
+      "sql",
+      "mongodb"
+    ],
+    "salary": "$88k-$154k",
+    "source": "dataset",
+    "original_index": 106
+  },
+  {
+    "id": -108,
+    "title": "Technical Lead",
+    "skills": [
+      "sql",
+      "ci/cd",
+      "go",
+      "java"
+    ],
+    "salary": "$90k-$150k",
+    "source": "dataset",
+    "original_index": 107
+  },
+  {
+    "id": -109,
+    "title": "Technical Lead",
+    "skills": [
+      "python",
+      "javascript",
+      "git",
+      "docker",
+      "java",
+      "node.js",
+      "ruby"
+    ],
+    "salary": "$98k-$141k",
+    "source": "dataset",
+    "original_index": 108
+  },
+  {
+    "id": -110,
+    "title": "Senior Finanzbuchhalter:in (m/w/d)",
+    "skills": [],
+    "salary": "$90k-$150k",
+    "source": "dataset",
+    "original_index": 109
+  },
+  {
+    "id": -111,
+    "title": "Analytics Lead, Operations",
+    "skills": [],
+    "salary": "$90k-$150k",
+    "source": "dataset",
+    "original_index": 110
+  },
+  {
+    "id": -112,
+    "title": "DevOps Engineer",
+    "skills": [
+      "typescript",
+      "ci/cd",
+      "git"
+    ],
+    "salary": "$85k-$154k",
+    "source": "dataset",
+    "original_index": 111
+  },
+  {
+    "id": -113,
+    "title": "QA Engineer",
+    "skills": [
+      "javascript",
+      "python",
+      "docker",
+      "rest apis"
+    ],
+    "salary": "$84k-$154k",
+    "source": "dataset",
+    "original_index": 112
+  },
+  {
+    "id": -114,
+    "title": "Data Scientist",
+    "skills": [
+      "java",
+      "rest apis",
+      "git",
+      "aws",
+      "node.js",
+      "machine learning"
+    ],
+    "salary": "$85k-$152k",
+    "source": "dataset",
+    "original_index": 113
+  },
+  {
+    "id": -115,
+    "title": "Full Stack Developer",
+    "skills": [
+      "kubernetes",
+      "rest apis",
+      "git",
+      "java",
+      "mongodb",
+      "ci/cd"
+    ],
+    "salary": "$89k-$148k",
+    "source": "dataset",
+    "original_index": 114
+  },
+  {
+    "id": -116,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "ruby",
+      "docker",
+      "agile",
+      "python",
+      "tensorflow"
+    ],
+    "salary": "$88k-$149k",
+    "source": "dataset",
+    "original_index": 115
+  },
+  {
+    "id": -117,
+    "title": "Full Stack Developer",
+    "skills": [
+      "aws",
+      "node.js",
+      "tensorflow",
+      "ruby"
+    ],
+    "salary": "$83k-$154k",
+    "source": "dataset",
+    "original_index": 116
+  },
+  {
+    "id": -118,
+    "title": "Solutions Architect",
+    "skills": [
+      "python",
+      "node.js",
+      "mongodb",
+      "sql",
+      "rest apis"
+    ],
+    "salary": "$86k-$151k",
+    "source": "dataset",
+    "original_index": 117
+  },
+  {
+    "id": -119,
+    "title": "Data Scientist",
+    "skills": [
+      "docker",
+      "python",
+      "rest apis",
+      "node.js",
+      "java"
+    ],
+    "salary": "$89k-$148k",
+    "source": "dataset",
+    "original_index": 118
+  },
+  {
+    "id": -120,
+    "title": "Technical Lead",
+    "skills": [
+      "python",
+      "javascript",
+      "git",
+      "machine learning",
+      "go",
+      "node.js",
+      "ci/cd"
+    ],
+    "salary": "$94k-$143k",
+    "source": "dataset",
+    "original_index": 119
+  },
+  {
+    "id": -121,
+    "title": "Solutions Architect",
+    "skills": [
+      "agile",
+      "typescript",
+      "docker",
+      "git",
+      "java"
+    ],
+    "salary": "$87k-$149k",
+    "source": "dataset",
+    "original_index": 120
+  },
+  {
+    "id": -122,
+    "title": "QA Engineer",
+    "skills": [
+      "machine learning",
+      "aws",
+      "docker",
+      "ruby",
+      "kubernetes"
+    ],
+    "salary": "$88k-$149k",
+    "source": "dataset",
+    "original_index": 121
+  },
+  {
+    "id": -123,
+    "title": "Frontend Developer",
+    "skills": [
+      "git",
+      "typescript",
+      "docker",
+      "go"
+    ],
+    "salary": "$86k-$151k",
+    "source": "dataset",
+    "original_index": 122
+  },
+  {
+    "id": -124,
+    "title": "Technical Lead",
+    "skills": [
+      "react",
+      "kubernetes",
+      "docker"
+    ],
+    "salary": "$81k-$154k",
+    "source": "dataset",
+    "original_index": 123
+  },
+  {
+    "id": -125,
+    "title": "Full Stack Developer",
+    "skills": [
+      "typescript",
+      "sql",
+      "node.js",
+      "agile",
+      "git",
+      "rest apis",
+      "machine learning"
+    ],
+    "salary": "$89k-$144k",
+    "source": "dataset",
+    "original_index": 124
+  },
+  {
+    "id": -126,
+    "title": "DevOps Engineer",
+    "skills": [
+      "ruby",
+      "python",
+      "aws",
+      "node.js",
+      "sql",
+      "git"
+    ],
+    "salary": "$88k-$144k",
+    "source": "dataset",
+    "original_index": 125
+  },
+  {
+    "id": -127,
+    "title": "Solutions Architect",
+    "skills": [
+      "go",
+      "react",
+      "tensorflow",
+      "ruby",
+      "java",
+      "agile",
+      "typescript"
+    ],
+    "salary": "$83k-$148k",
+    "source": "dataset",
+    "original_index": 126
+  },
+  {
+    "id": -128,
+    "title": "Software Engineer",
+    "skills": [
+      "agile",
+      "java",
+      "git",
+      "docker"
+    ],
+    "salary": "$89k-$142k",
+    "source": "dataset",
+    "original_index": 127
+  },
+  {
+    "id": -129,
+    "title": "Security Engineer",
+    "skills": [
+      "agile",
+      "go",
+      "docker",
+      "ci/cd"
+    ],
+    "salary": "$88k-$142k",
+    "source": "dataset",
+    "original_index": 128
+  },
+  {
+    "id": -130,
+    "title": "QA Engineer",
+    "skills": [
+      "typescript",
+      "react",
+      "rest apis"
+    ],
+    "salary": "$79k-$151k",
+    "source": "dataset",
+    "original_index": 129
+  },
+  {
+    "id": -131,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "java",
+      "kubernetes",
+      "typescript",
+      "ruby"
+    ],
+    "salary": "$88k-$142k",
+    "source": "dataset",
+    "original_index": 130
+  },
+  {
+    "id": -132,
+    "title": "QA Engineer",
+    "skills": [
+      "tensorflow",
+      "python",
+      "rest apis"
+    ],
+    "salary": "$89k-$140k",
+    "source": "dataset",
+    "original_index": 131
+  },
+  {
+    "id": -133,
+    "title": "UX Designer",
+    "skills": [
+      "kubernetes",
+      "aws",
+      "agile",
+      "python"
+    ],
+    "salary": "$84k-$144k",
+    "source": "dataset",
+    "original_index": 132
+  },
+  {
+    "id": -134,
+    "title": "Technical Lead",
+    "skills": [
+      "react",
+      "machine learning",
+      "go",
+      "sql"
+    ],
+    "salary": "$86k-$141k",
+    "source": "dataset",
+    "original_index": 133
+  },
+  {
+    "id": -135,
+    "title": "Data Scientist",
+    "skills": [
+      "python",
+      "git",
+      "agile",
+      "rest apis",
+      "react",
+      "sql",
+      "mongodb"
+    ],
+    "salary": "$88k-$139k",
+    "source": "dataset",
+    "original_index": 134
+  },
+  {
+    "id": -136,
+    "title": "Security Engineer",
+    "skills": [
+      "typescript",
+      "ci/cd",
+      "python",
+      "docker",
+      "go",
+      "ruby",
+      "react"
+    ],
+    "salary": "$78k-$148k",
+    "source": "dataset",
+    "original_index": 135
+  },
+  {
+    "id": -137,
+    "title": "Junior Developer",
+    "skills": [
+      "go",
+      "python",
+      "ci/cd"
+    ],
+    "salary": "$91k-$134k",
+    "source": "dataset",
+    "original_index": 136
+  },
+  {
+    "id": -138,
+    "title": "Backend Developer",
+    "skills": [
+      "docker",
+      "rest apis",
+      "aws",
+      "java",
+      "python",
+      "typescript"
+    ],
+    "salary": "$73k-$150k",
+    "source": "dataset",
+    "original_index": 137
+  },
+  {
+    "id": -139,
+    "title": "Full Stack Developer",
+    "skills": [
+      "go",
+      "docker",
+      "machine learning",
+      "python",
+      "kubernetes",
+      "react",
+      "aws"
+    ],
+    "salary": "$79k-$144k",
+    "source": "dataset",
+    "original_index": 138
+  },
+  {
+    "id": -140,
+    "title": "Software Engineer",
+    "skills": [
+      "aws",
+      "machine learning",
+      "docker",
+      "javascript",
+      "typescript",
+      "java",
+      "node.js"
+    ],
+    "salary": "$86k-$138k",
+    "source": "dataset",
+    "original_index": 139
+  },
+  {
+    "id": -141,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "python",
+      "tensorflow",
+      "mongodb",
+      "aws",
+      "go",
+      "javascript",
+      "typescript"
+    ],
+    "salary": "$89k-$134k",
+    "source": "dataset",
+    "original_index": 140
+  },
+  {
+    "id": -142,
+    "title": "Data Scientist",
+    "skills": [
+      "mongodb",
+      "node.js",
+      "rest apis"
+    ],
+    "salary": "$74k-$150k",
+    "source": "dataset",
+    "original_index": 141
+  },
+  {
+    "id": -143,
+    "title": "Frontend Developer",
+    "skills": [
+      "node.js",
+      "typescript",
+      "machine learning",
+      "python",
+      "go",
+      "agile",
+      "ruby"
+    ],
+    "salary": "$76k-$147k",
+    "source": "dataset",
+    "original_index": 142
+  },
+  {
+    "id": -144,
+    "title": "System Administrator",
+    "skills": [
+      "mongodb",
+      "machine learning",
+      "sql",
+      "ruby",
+      "javascript",
+      "go",
+      "kubernetes"
+    ],
+    "salary": "$86k-$137k",
+    "source": "dataset",
+    "original_index": 143
+  },
+  {
+    "id": -145,
+    "title": "Backend Developer",
+    "skills": [
+      "ruby",
+      "javascript",
+      "agile",
+      "sql",
+      "ci/cd"
+    ],
+    "salary": "$71k-$152k",
+    "source": "dataset",
+    "original_index": 144
+  },
+  {
+    "id": -146,
+    "title": "Full Stack Developer",
+    "skills": [
+      "kubernetes",
+      "docker",
+      "node.js",
+      "git"
+    ],
+    "salary": "$75k-$148k",
+    "source": "dataset",
+    "original_index": 145
+  },
+  {
+    "id": -147,
+    "title": "Junior Developer",
+    "skills": [
+      "sql",
+      "machine learning",
+      "typescript",
+      "javascript",
+      "ci/cd",
+      "docker"
+    ],
+    "salary": "$88k-$135k",
+    "source": "dataset",
+    "original_index": 146
+  },
+  {
+    "id": -148,
+    "title": "Software Engineer",
+    "skills": [
+      "node.js",
+      "sql",
+      "docker",
+      "kubernetes",
+      "javascript"
+    ],
+    "salary": "$72k-$150k",
+    "source": "dataset",
+    "original_index": 147
+  },
+  {
+    "id": -149,
+    "title": "DevOps Engineer",
+    "skills": [
+      "git",
+      "ruby",
+      "go",
+      "machine learning",
+      "mongodb"
+    ],
+    "salary": "$72k-$150k",
+    "source": "dataset",
+    "original_index": 148
+  },
+  {
+    "id": -150,
+    "title": "Full Stack Developer",
+    "skills": [
+      "tensorflow",
+      "rest apis",
+      "git",
+      "agile"
+    ],
+    "salary": "$81k-$141k",
+    "source": "dataset",
+    "original_index": 149
+  },
+  {
+    "id": -151,
+    "title": "Software Engineer",
+    "skills": [
+      "node.js",
+      "ci/cd",
+      "typescript",
+      "kubernetes",
+      "mongodb"
+    ],
+    "salary": "$73k-$149k",
+    "source": "dataset",
+    "original_index": 150
+  },
+  {
+    "id": -152,
+    "title": "Business Analyst",
+    "skills": [
+      "sql",
+      "docker",
+      "aws",
+      "kubernetes",
+      "python"
+    ],
+    "salary": "$79k-$141k",
+    "source": "dataset",
+    "original_index": 151
+  },
+  {
+    "id": -153,
+    "title": "System Administrator",
+    "skills": [
+      "agile",
+      "node.js",
+      "react",
+      "rest apis"
+    ],
+    "salary": "$79k-$141k",
+    "source": "dataset",
+    "original_index": 152
+  },
+  {
+    "id": -154,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "aws",
+      "go",
+      "git",
+      "react"
+    ],
+    "salary": "$79k-$141k",
+    "source": "dataset",
+    "original_index": 153
+  },
+  {
+    "id": -155,
+    "title": "Frontend Developer",
+    "skills": [
+      "machine learning",
+      "python",
+      "docker",
+      "git",
+      "node.js"
+    ],
+    "salary": "$87k-$132k",
+    "source": "dataset",
+    "original_index": 154
+  },
+  {
+    "id": -156,
+    "title": "UX Designer",
+    "skills": [
+      "docker",
+      "typescript",
+      "rest apis",
+      "kubernetes",
+      "tensorflow",
+      "ruby",
+      "react"
+    ],
+    "salary": "$80k-$139k",
+    "source": "dataset",
+    "original_index": 155
+  },
+  {
+    "id": -157,
+    "title": "Junior Developer",
+    "skills": [
+      "javascript",
+      "kubernetes",
+      "rest apis",
+      "python",
+      "aws",
+      "tensorflow"
+    ],
+    "salary": "$75k-$145k",
+    "source": "dataset",
+    "original_index": 156
+  },
+  {
+    "id": -158,
+    "title": "C#/.NET Developer (m/f/d)",
+    "skills": [],
+    "salary": "$80k-$140k",
+    "source": "dataset",
+    "original_index": 157
+  },
+  {
+    "id": -159,
+    "title": "Full Stack Engineer (m/w/d)",
+    "skills": [],
+    "salary": "$80k-$140k",
+    "source": "dataset",
+    "original_index": 158
+  },
+  {
+    "id": -160,
+    "title": "Forward Deployed Engineer (m/f/d)",
+    "skills": [],
+    "salary": "$80k-$140k",
+    "source": "dataset",
+    "original_index": 159
+  },
+  {
+    "id": -161,
+    "title": "Solutions Architect",
+    "skills": [
+      "mongodb",
+      "typescript",
+      "machine learning",
+      "ruby",
+      "python",
+      "agile",
+      "tensorflow"
+    ],
+    "salary": "$79k-$139k",
+    "source": "dataset",
+    "original_index": 160
+  },
+  {
+    "id": -162,
+    "title": "Security Engineer",
+    "skills": [
+      "python",
+      "react",
+      "ci/cd"
+    ],
+    "salary": "$83k-$136k",
+    "source": "dataset",
+    "original_index": 161
+  },
+  {
+    "id": -163,
+    "title": "Solutions Architect",
+    "skills": [
+      "ci/cd",
+      "machine learning",
+      "docker",
+      "typescript"
+    ],
+    "salary": "$74k-$145k",
+    "source": "dataset",
+    "original_index": 162
+  },
+  {
+    "id": -164,
+    "title": "Solutions Architect",
+    "skills": [
+      "aws",
+      "ci/cd",
+      "python"
+    ],
+    "salary": "$87k-$132k",
+    "source": "dataset",
+    "original_index": 163
+  },
+  {
+    "id": -165,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "kubernetes",
+      "tensorflow",
+      "javascript",
+      "git",
+      "react",
+      "python",
+      "go"
+    ],
+    "salary": "$86k-$132k",
+    "source": "dataset",
+    "original_index": 164
+  },
+  {
+    "id": -166,
+    "title": "Security Engineer",
+    "skills": [
+      "rest apis",
+      "react",
+      "ruby",
+      "python",
+      "git"
+    ],
+    "salary": "$85k-$132k",
+    "source": "dataset",
+    "original_index": 165
+  },
+  {
+    "id": -167,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "machine learning",
+      "react",
+      "rest apis",
+      "ci/cd",
+      "go",
+      "docker"
+    ],
+    "salary": "$77k-$139k",
+    "source": "dataset",
+    "original_index": 166
+  },
+  {
+    "id": -168,
+    "title": "Backend Developer",
+    "skills": [
+      "ci/cd",
+      "agile",
+      "sql",
+      "tensorflow",
+      "docker"
+    ],
+    "salary": "$76k-$139k",
+    "source": "dataset",
+    "original_index": 167
+  },
+  {
+    "id": -169,
+    "title": "Software Engineer",
+    "skills": [
+      "aws",
+      "git",
+      "ruby",
+      "tensorflow",
+      "agile"
+    ],
+    "salary": "$78k-$137k",
+    "source": "dataset",
+    "original_index": 168
+  },
+  {
+    "id": -170,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "ci/cd",
+      "go",
+      "node.js",
+      "ruby",
+      "rest apis"
+    ],
+    "salary": "$81k-$134k",
+    "source": "dataset",
+    "original_index": 169
+  },
+  {
+    "id": -171,
+    "title": "Frontend Developer",
+    "skills": [
+      "java",
+      "react",
+      "agile",
+      "docker",
+      "python",
+      "machine learning"
+    ],
+    "salary": "$75k-$140k",
+    "source": "dataset",
+    "original_index": 170
+  },
+  {
+    "id": -172,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "machine learning",
+      "go",
+      "git",
+      "docker",
+      "rest apis",
+      "ci/cd"
+    ],
+    "salary": "$81k-$133k",
+    "source": "dataset",
+    "original_index": 171
+  },
+  {
+    "id": -173,
+    "title": "Solutions Architect",
+    "skills": [
+      "ruby",
+      "python",
+      "react",
+      "java",
+      "tensorflow",
+      "javascript",
+      "rest apis"
+    ],
+    "salary": "$81k-$133k",
+    "source": "dataset",
+    "original_index": 172
+  },
+  {
+    "id": -174,
+    "title": "Solutions Architect",
+    "skills": [
+      "node.js",
+      "mongodb",
+      "go",
+      "agile",
+      "aws",
+      "typescript",
+      "machine learning"
+    ],
+    "salary": "$83k-$131k",
+    "source": "dataset",
+    "original_index": 173
+  },
+  {
+    "id": -175,
+    "title": "Software Engineer",
+    "skills": [
+      "ci/cd",
+      "python",
+      "kubernetes"
+    ],
+    "salary": "$78k-$136k",
+    "source": "dataset",
+    "original_index": 174
+  },
+  {
+    "id": -176,
+    "title": "Data Scientist",
+    "skills": [
+      "rest apis",
+      "aws",
+      "sql"
+    ],
+    "salary": "$82k-$131k",
+    "source": "dataset",
+    "original_index": 175
+  },
+  {
+    "id": -177,
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "react",
+      "node.js",
+      "docker",
+      "python",
+      "ruby"
+    ],
+    "salary": "$73k-$140k",
+    "source": "dataset",
+    "original_index": 176
+  },
+  {
+    "id": -178,
+    "title": "Software Engineer",
+    "skills": [
+      "tensorflow",
+      "machine learning",
+      "node.js",
+      "javascript",
+      "agile",
+      "typescript"
+    ],
+    "salary": "$74k-$138k",
+    "source": "dataset",
+    "original_index": 177
+  },
+  {
+    "id": -179,
+    "title": "Solutions Architect",
+    "skills": [
+      "go",
+      "agile",
+      "python",
+      "docker",
+      "ci/cd",
+      "react",
+      "tensorflow"
+    ],
+    "salary": "$76k-$135k",
+    "source": "dataset",
+    "original_index": 178
+  },
+  {
+    "id": -180,
+    "title": "DevOps Engineer",
+    "skills": [
+      "machine learning",
+      "python",
+      "typescript",
+      "kubernetes",
+      "rest apis",
+      "ruby"
+    ],
+    "salary": "$71k-$140k",
+    "source": "dataset",
+    "original_index": 179
+  },
+  {
+    "id": -181,
+    "title": "Frontend Developer",
+    "skills": [
+      "typescript",
+      "react",
+      "agile",
+      "sql",
+      "git",
+      "go",
+      "mongodb"
+    ],
+    "salary": "$72k-$138k",
+    "source": "dataset",
+    "original_index": 180
+  },
+  {
+    "id": -182,
+    "title": "DevOps Engineer",
+    "skills": [
+      "ruby",
+      "go",
+      "mongodb",
+      "typescript",
+      "machine learning"
+    ],
+    "salary": "$75k-$135k",
+    "source": "dataset",
+    "original_index": 181
+  },
+  {
+    "id": -183,
+    "title": "DevOps Engineer",
+    "skills": [
+      "agile",
+      "docker",
+      "react",
+      "go",
+      "sql",
+      "kubernetes",
+      "ci/cd"
+    ],
+    "salary": "$71k-$139k",
+    "source": "dataset",
+    "original_index": 182
+  },
+  {
+    "id": -184,
+    "title": "System Administrator",
+    "skills": [
+      "sql",
+      "kubernetes",
+      "git",
+      "go",
+      "ruby",
+      "agile"
+    ],
+    "salary": "$84k-$125k",
+    "source": "dataset",
+    "original_index": 183
+  },
+  {
+    "id": -185,
+    "title": "QA Engineer",
+    "skills": [
+      "go",
+      "agile",
+      "typescript",
+      "ci/cd",
+      "tensorflow",
+      "ruby",
+      "java"
+    ],
+    "salary": "$70k-$138k",
+    "source": "dataset",
+    "original_index": 184
+  },
+  {
+    "id": -186,
+    "title": "Software Engineer",
+    "skills": [
+      "agile",
+      "kubernetes",
+      "machine learning"
+    ],
+    "salary": "$74k-$134k",
+    "source": "dataset",
+    "original_index": 185
+  },
+  {
+    "id": -187,
+    "title": "Solutions Architect",
+    "skills": [
+      "kubernetes",
+      "python",
+      "machine learning"
+    ],
+    "salary": "$71k-$134k",
+    "source": "dataset",
+    "original_index": 186
+  },
+  {
+    "id": -188,
+    "title": "Full Stack Developer",
+    "skills": [
+      "sql",
+      "go",
+      "typescript",
+      "ci/cd",
+      "node.js",
+      "java"
+    ],
+    "salary": "$76k-$130k",
+    "source": "dataset",
+    "original_index": 187
+  },
+  {
+    "id": -189,
+    "title": "Security Engineer",
+    "skills": [
+      "docker",
+      "agile",
+      "ruby",
+      "sql",
+      "machine learning",
+      "tensorflow"
+    ],
+    "salary": "$71k-$134k",
+    "source": "dataset",
+    "original_index": 188
+  },
+  {
+    "id": -190,
+    "title": "Business Analyst",
+    "skills": [
+      "machine learning",
+      "node.js",
+      "docker",
+      "ci/cd"
+    ],
+    "salary": "$82k-$122k",
+    "source": "dataset",
+    "original_index": 189
+  },
+  {
+    "id": -191,
+    "title": "Junior Developer",
+    "skills": [
+      "agile",
+      "java",
+      "aws",
+      "git",
+      "machine learning",
+      "ruby",
+      "docker"
+    ],
+    "salary": "$73k-$123k",
+    "source": "dataset",
+    "original_index": 190
+  },
+  {
+    "id": -192,
+    "title": "Business Analyst",
+    "skills": [
+      "agile",
+      "go",
+      "ci/cd"
+    ],
+    "salary": "$69k-$124k",
+    "source": "dataset",
+    "original_index": 191
+  },
+  {
+    "id": -193,
+    "title": "Junior Developer",
+    "skills": [
+      "git",
+      "mongodb",
+      "rest apis",
+      "agile",
+      "go",
+      "ci/cd",
+      "python"
+    ],
+    "salary": "$70k-$121k",
+    "source": "dataset",
+    "original_index": 192
+  },
+  {
+    "id": -194,
+    "title": "Junior Developer",
+    "skills": [
+      "ruby",
+      "ci/cd",
+      "aws",
+      "node.js",
+      "git",
+      "sql"
+    ],
+    "salary": "$71k-$119k",
+    "source": "dataset",
+    "original_index": 193
+  },
+  {
+    "id": -195,
+    "title": "Business Analyst",
+    "skills": [
+      "docker",
+      "tensorflow",
+      "react",
+      "agile",
+      "python",
+      "sql",
+      "ci/cd"
+    ],
+    "salary": "$65k-$114k",
+    "source": "dataset",
+    "original_index": 194
+  },
+  {
+    "id": -196,
+    "title": "System Administrator",
+    "skills": [
+      "react",
+      "agile",
+      "python",
+      "docker",
+      "javascript",
+      "kubernetes"
+    ],
+    "salary": "$65k-$112k",
+    "source": "dataset",
+    "original_index": 195
+  },
+  {
+    "id": -197,
+    "title": "Junior Developer",
+    "skills": [
+      "mongodb",
+      "python",
+      "typescript",
+      "react",
+      "node.js"
+    ],
+    "salary": "$57k-$119k",
+    "source": "dataset",
+    "original_index": 196
+  },
+  {
+    "id": -198,
+    "title": "Junior Developer",
+    "skills": [
+      "mongodb",
+      "go",
+      "ci/cd",
+      "react",
+      "java",
+      "kubernetes",
+      "git"
+    ],
+    "salary": "$61k-$114k",
+    "source": "dataset",
+    "original_index": 197
+  },
+  {
+    "id": -199,
+    "title": "UX Designer",
+    "skills": [
+      "agile",
+      "tensorflow",
+      "ruby",
+      "javascript",
+      "docker"
+    ],
+    "salary": "$66k-$105k",
+    "source": "dataset",
+    "original_index": 198
+  },
+  {
+    "id": -200,
+    "title": "System Administrator",
+    "skills": [
+      "node.js",
+      "react",
+      "rest apis",
+      "kubernetes"
+    ],
+    "salary": "$64k-$107k",
+    "source": "dataset",
+    "original_index": 199
+  },
+  {
+    "id": -201,
+    "title": "System Administrator",
+    "skills": [
+      "python",
+      "ruby",
+      "machine learning",
+      "sql",
+      "docker"
+    ],
+    "salary": "$69k-$101k",
+    "source": "dataset",
+    "original_index": 200
+  },
+  {
+    "id": -202,
+    "title": "System Administrator",
+    "skills": [
+      "aws",
+      "react",
+      "agile",
+      "typescript"
+    ],
+    "salary": "$63k-$103k",
+    "source": "dataset",
+    "original_index": 201
+  },
+  {
+    "id": -203,
+    "title": "Business Analyst",
+    "skills": [
+      "typescript",
+      "git",
+      "go"
+    ],
+    "salary": "$59k-$106k",
+    "source": "dataset",
+    "original_index": 202
+  },
+  {
+    "id": -204,
+    "title": "Data Analyst",
+    "skills": [
+      "docker",
+      "aws",
+      "mongodb",
+      "kubernetes",
+      "javascript"
+    ],
+    "salary": "$60k-$104k",
+    "source": "dataset",
+    "original_index": 203
+  },
+  {
+    "id": -205,
+    "title": "System Administrator",
+    "skills": [
+      "rest apis",
+      "aws",
+      "react"
+    ],
+    "salary": "$65k-$99k",
+    "source": "dataset",
+    "original_index": 204
+  },
+  {
+    "id": -206,
+    "title": "UX Designer",
+    "skills": [
+      "ruby",
+      "react",
+      "javascript",
+      "typescript",
+      "sql",
+      "aws"
+    ],
+    "salary": "$62k-$102k",
+    "source": "dataset",
+    "original_index": 205
+  },
+  {
+    "id": -207,
+    "title": "System Administrator",
+    "skills": [
+      "node.js",
+      "react",
+      "machine learning",
+      "ci/cd",
+      "agile",
+      "typescript",
+      "java"
+    ],
+    "salary": "$56k-$108k",
+    "source": "dataset",
+    "original_index": 206
+  },
+  {
+    "id": -208,
+    "title": "Business Analyst",
+    "skills": [
+      "aws",
+      "javascript",
+      "mongodb",
+      "tensorflow",
+      "machine learning",
+      "ruby",
+      "agile"
+    ],
+    "salary": "$61k-$102k",
+    "source": "dataset",
+    "original_index": 207
+  },
+  {
+    "id": -209,
+    "title": "Business Analyst",
+    "skills": [
+      "ruby",
+      "node.js",
+      "git",
+      "tensorflow",
+      "ci/cd"
+    ],
+    "salary": "$69k-$91k",
+    "source": "dataset",
+    "original_index": 208
+  },
+  {
+    "id": -210,
+    "title": "Business Analyst",
+    "skills": [
+      "mongodb",
+      "machine learning",
+      "javascript",
+      "aws",
+      "node.js",
+      "python"
+    ],
+    "salary": "$60k-$99k",
+    "source": "dataset",
+    "original_index": 209
+  },
+  {
+    "id": -211,
+    "title": "Werkstudent:in Performance Marketing / PPC (Meta Ads & Google Ads)",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 210
+  },
+  {
+    "id": -212,
+    "title": "** SAP Consultant - Schwerpunkt Security-Beratung **",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 211
+  },
+  {
+    "id": -213,
+    "title": "Praktikum Social Media Content",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 212
+  },
+  {
+    "id": -214,
+    "title": "On-Site Support Specialist (m/w/d) - 1389",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 213
+  },
+  {
+    "id": -215,
+    "title": "Werkstudent Standortanalyse & PPS-Optimierung Außenwerbung (m/w/d) (Hybrid · datenbasiert · regelmäßige Feedbackmeetings im Büro)",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 214
+  },
+  {
+    "id": -216,
+    "title": "Sachbearbeiter (m/w/d) Abrechnung/Faktura Schadenmanagement als Elternzeitvertretung (befristet)",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 215
+  },
+  {
+    "id": -217,
+    "title": "Content Producer, mit Fokus auf Video (m/w/d)",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 216
+  },
+  {
+    "id": -218,
+    "title": "Fachkraft für Lebensmitteltechnik (Mitarbeiter im Prozessbereich) (m/w/d)",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 217
+  },
+  {
+    "id": -219,
+    "title": "Projektingenieur Wasserver- und Entsorgung (m/w/d) mit Führungsverantwortung in München",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 218
+  },
+  {
+    "id": -220,
+    "title": "Let's connect, Open Application",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 219
+  },
+  {
+    "id": -221,
+    "title": "Scooter Mechanic",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 220
+  },
+  {
+    "id": -222,
+    "title": "Scooter Mechanic",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 221
+  },
+  {
+    "id": -223,
+    "title": "Scooter Mechanic",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 222
+  },
+  {
+    "id": -224,
+    "title": "Werkstudent Webentwicklung (m/w/d)",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 223
+  },
+  {
+    "id": -225,
+    "title": "Post-Onboarding Success Specialist",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 224
+  },
+  {
+    "id": -226,
+    "title": "Scooter Mechanic",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 225
+  },
+  {
+    "id": -227,
+    "title": "Scooter Mechanic",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 226
+  },
+  {
+    "id": -228,
+    "title": "Scooter Mechanic",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 227
+  },
+  {
+    "id": -229,
+    "title": "Scooter Mechanic",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 228
+  },
+  {
+    "id": -230,
+    "title": "Fleet Operations Driver",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 229
+  },
+  {
+    "id": -231,
+    "title": "Strategic HR Business Partner (f/m/d)",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 230
+  },
+  {
+    "id": -232,
+    "title": "Scooter Mechanic",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 231
+  },
+  {
+    "id": -233,
+    "title": "Scooter Mechanic",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 232
+  },
+  {
+    "id": -234,
+    "title": "Scooter Mechanic",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 233
+  },
+  {
+    "id": -235,
+    "title": "Scooter Mechanic",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 234
+  },
+  {
+    "id": -236,
+    "title": "Fleet Operations Driver",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 235
+  },
+  {
+    "id": -237,
+    "title": "Fleet Operations Driver",
+    "skills": [],
+    "salary": "$60k-$100k",
+    "source": "dataset",
+    "original_index": 236
+  },
+  {
+    "id": -238,
+    "title": "Data Analyst",
+    "skills": [
+      "kubernetes",
+      "node.js",
+      "java",
+      "sql",
+      "go",
+      "react"
+    ],
+    "salary": "$50k-$107k",
+    "source": "dataset",
+    "original_index": 237
+  },
+  {
+    "id": -239,
+    "title": "Business Analyst",
+    "skills": [
+      "rest apis",
+      "kubernetes",
+      "mongodb"
+    ],
+    "salary": "$63k-$94k",
+    "source": "dataset",
+    "original_index": 238
+  },
+  {
+    "id": -240,
+    "title": "UX Designer",
+    "skills": [
+      "java",
+      "docker",
+      "machine learning"
+    ],
+    "salary": "$65k-$91k",
+    "source": "dataset",
+    "original_index": 239
+  },
+  {
+    "id": -241,
+    "title": "UX Designer",
+    "skills": [
+      "sql",
+      "mongodb",
+      "ruby",
+      "aws"
+    ],
+    "salary": "$53k-$103k",
+    "source": "dataset",
+    "original_index": 240
+  },
+  {
+    "id": -242,
+    "title": "Data Analyst",
+    "skills": [
+      "sql",
+      "go",
+      "javascript",
+      "machine learning",
+      "rest apis"
+    ],
+    "salary": "$52k-$103k",
+    "source": "dataset",
+    "original_index": 241
+  },
+  {
+    "id": -243,
+    "title": "UX Designer",
+    "skills": [
+      "aws",
+      "javascript",
+      "machine learning",
+      "rest apis",
+      "python",
+      "git",
+      "go"
+    ],
+    "salary": "$55k-$99k",
+    "source": "dataset",
+    "original_index": 242
+  },
+  {
+    "id": -244,
+    "title": "Data Analyst",
+    "skills": [
+      "javascript",
+      "kubernetes",
+      "typescript",
+      "python",
+      "tensorflow",
+      "ruby",
+      "git"
+    ],
+    "salary": "$53k-$100k",
+    "source": "dataset",
+    "original_index": 243
+  },
+  {
+    "id": -245,
+    "title": "UX Designer",
+    "skills": [
+      "git",
+      "python",
+      "aws",
+      "react"
+    ],
+    "salary": "$55k-$98k",
+    "source": "dataset",
+    "original_index": 244
+  },
+  {
+    "id": -246,
+    "title": "Data Analyst",
+    "skills": [
+      "python",
+      "typescript",
+      "tensorflow",
+      "ruby"
+    ],
+    "salary": "$51k-$91k",
+    "source": "dataset",
+    "original_index": 245
+  },
+  {
+    "id": -247,
+    "title": "Business Analyst",
+    "skills": [
+      "python",
+      "ci/cd",
+      "machine learning",
+      "sql"
+    ],
+    "salary": "$52k-$90k",
+    "source": "dataset",
+    "original_index": 246
+  },
+  {
+    "id": -248,
+    "title": "(Junior) Testautomatisierer (m/w/d) #LowCode",
+    "skills": [],
+    "salary": "$45k-$70k",
+    "source": "dataset",
+    "original_index": 247
+  },
+  {
+    "id": -249,
+    "title": "(Junior) Media Buyer Influencer Marketing (m/w/d)",
+    "skills": [],
+    "salary": "$45k-$70k",
+    "source": "dataset",
+    "original_index": 248
+  },
+  {
+    "id": -250,
+    "title": "(Junior) Softwareentwickler (m/w/d) #LowCode",
+    "skills": [],
+    "salary": "$45k-$70k",
+    "source": "dataset",
+    "original_index": 249
+  }
+]
