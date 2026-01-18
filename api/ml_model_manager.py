@@ -1,27 +1,36 @@
+# api/ml_model_manager.py
+"""
+Updated Model Manager - Manages both PRO and ULTRA PRO models
+"""
+
 import os
-import pickle
 import json
-import pandas as pd
 from datetime import datetime, timedelta
 from django.conf import settings
-from .ml_engine import JobRecommendationEngine
+from .ml_pro_engine import ProJobRecommendationEngine
+from .ml_ultra_pro_engine import UltraProJobRecommendationEngine
 from .dataset_processor import DatasetProcessor
 
 class ModelManager:
-    """Manages ML model training - works even with empty database"""
+    """Manages both PRO and ULTRA PRO ML models"""
     
     def __init__(self):
-        self.model_file = os.path.join(settings.BASE_DIR, 'ml_model.pkl')
+        # File paths
+        self.pro_model_file = os.path.join(settings.BASE_DIR, 'pro_model.pkl')
+        self.ultra_pro_model_file = os.path.join(settings.BASE_DIR, 'ultra_pro_model.pkl')
         self.training_meta_file = os.path.join(settings.BASE_DIR, 'training_metadata.json')
         self.dataset_file = os.path.join(settings.BASE_DIR, 'job_market.csv')
         self.processed_dataset_file = os.path.join(settings.BASE_DIR, 'processed_jobs.json')
         
-        self.engine = None
-        self.job_count_threshold = 50
+        # Model instances
+        self.pro_engine = None
+        self.ultra_pro_engine = None
+        
+        # Configuration
         self.retrain_interval_days = 7
     
     def should_retrain(self):
-        """Check if model needs retraining"""
+        """Check if models need retraining"""
         if not os.path.exists(self.training_meta_file):
             print("No training metadata found - needs training")
             return True
@@ -44,7 +53,7 @@ class ModelManager:
             return True
     
     def get_dataset_jobs(self):
-        """STRICTLY load and process dataset CSV file"""
+        """Load and process dataset CSV file"""
         if not os.path.exists(self.dataset_file):
             raise FileNotFoundError(
                 f"Dataset file not found at: {self.dataset_file}\n"
@@ -74,9 +83,9 @@ class ModelManager:
         return dataset_jobs
     
     def get_database_jobs(self):
-        """STRICTLY get jobs from database - returns empty list if fails"""
+        """Get jobs from database - returns empty list if fails"""
         try:
-            from .models import Job, JobSkill, Skill
+            from .models import Job, JobSkill
             jobs = Job.objects.filter(status='active')
             if not jobs.exists():
                 print("⚠ No jobs in database (table is empty)")
@@ -91,6 +100,8 @@ class ModelManager:
                 job_data.append({
                     'id': job.id,
                     'title': job.title,
+                    'company': 'Company',  # Add if you have company field
+                    'location': job.location or 'Remote',
                     'skills': skills,
                     'salary': job.salary_range or "$50k-$100k",
                     'source': 'database'
@@ -100,24 +111,24 @@ class ModelManager:
             return job_data
             
         except Exception as e:
-            print(f"⚠ Could not load database jobs (tables may not exist): {e}")
+            print(f"⚠ Could not load database jobs: {e}")
             return []
     
     def get_combined_training_data(self):
-        """Get training data: dataset FIRST, database SECOND"""
+        """Get training data: dataset + database"""
         print("\n" + "="*50)
         print("COLLECTING TRAINING DATA")
         print("="*50)
         
-        # 1. Always try dataset first (required)
+        # 1. Try dataset (required)
         try:
             dataset_jobs = self.get_dataset_jobs()
         except Exception as e:
             print(f"❌ CRITICAL: {e}")
-            print("Model cannot be trained without dataset.")
+            print("Models cannot be trained without dataset.")
             raise
         
-        # 2. Try database (optional - can be empty)
+        # 2. Try database (optional)
         db_jobs = self.get_database_jobs()
         
         # 3. Combine
@@ -129,66 +140,88 @@ class ModelManager:
         print(f"   Total jobs: {len(all_jobs)}")
         print("="*50)
         
-        return all_jobs
+        return all_jobs, len(dataset_jobs), len(db_jobs)
     
     def train_or_load_model(self):
-        """Train model if needed, otherwise load existing"""
-        if os.path.exists(self.model_file) and not self.should_retrain():
-            print("\n🔄 Loading existing model...")
+        """Train or load both PRO and ULTRA PRO models"""
+        return self.train_or_load_models()
+    
+    def train_or_load_models(self):
+        """Train or load both PRO and ULTRA PRO models"""
+        if (os.path.exists(self.pro_model_file) and 
+            os.path.exists(self.ultra_pro_model_file) and 
+            not self.should_retrain()):
+            
+            print("\nLoading existing models...")
             try:
-                self.engine = JobRecommendationEngine(n_clusters=8)
-                self.engine.load_model(self.model_file)
-                print("✅ Model loaded successfully")
+                # Load PRO model
+                self.pro_engine = ProJobRecommendationEngine(n_clusters=8)
+                self.pro_engine.load_model(self.pro_model_file)
+                
+                # Load ULTRA PRO model
+                self.ultra_pro_engine = UltraProJobRecommendationEngine(n_clusters=10)
+                self.ultra_pro_engine.load_model(self.ultra_pro_model_file)
+                
+                print("Both models loaded successfully")
                 return True
             except Exception as e:
-                print(f"❌ Failed to load model: {e}")
+                print(f"Failed to load models: {e}")
                 print("Retraining...")
         
-        print("\n🎯 Training new model...")
-        return self.retrain_model()
+        print("\n🎯 Training new models...")
+        return self.retrain_models()
     
-    def retrain_model(self):
-        """Retrain the model with combined data"""
+    def retrain_models(self):
+        """Retrain both PRO and ULTRA PRO models"""
         try:
             # Get training data
-            all_jobs = self.get_combined_training_data()
+            all_jobs, dataset_count, db_count = self.get_combined_training_data()
             
             if not all_jobs:
                 raise ValueError("No training data available")
             
-            # Determine optimal number of clusters
-            n_clusters = min(10, len(all_jobs) // 10)
-            if n_clusters < 2:
-                n_clusters = 2
+            # Train PRO model
+            print("\n🔵 Training PRO Model...")
+            pro_clusters = min(8, len(all_jobs) // 10) if len(all_jobs) >= 10 else 2
+            self.pro_engine = ProJobRecommendationEngine(n_clusters=pro_clusters)
+            self.pro_engine.prepare_and_train(all_jobs)
+            self.pro_engine.save_model(self.pro_model_file)
             
-            # Initialize and train engine
-            self.engine = JobRecommendationEngine(n_clusters=n_clusters)
-            self.engine.prepare_and_train(all_jobs)
-            
-            # Save model
-            self.engine.save_model(self.model_file)
+            # Train ULTRA PRO model
+            print("\nTraining ULTRA PRO Model...")
+            ultra_clusters = min(10, len(all_jobs) // 8) if len(all_jobs) >= 8 else 2
+            self.ultra_pro_engine = UltraProJobRecommendationEngine(n_clusters=ultra_clusters)
+            self.ultra_pro_engine.prepare_and_train(all_jobs)
+            self.ultra_pro_engine.save_model(self.ultra_pro_model_file)
             
             # Save training metadata
             meta = {
                 'last_trained': datetime.now().isoformat(),
                 'total_training_jobs': len(all_jobs),
-                'n_clusters': self.engine.n_clusters,
-                'dataset_jobs': len([j for j in all_jobs if j.get('source') == 'dataset']),
-                'database_jobs': len([j for j in all_jobs if j.get('source') == 'database'])
+                'dataset_jobs': dataset_count,
+                'database_jobs': db_count,
+                'pro_model': {
+                    'n_clusters': self.pro_engine.n_clusters,
+                    'skills': len(self.pro_engine.mlb.classes_)
+                },
+                'ultra_pro_model': {
+                    'n_clusters': self.ultra_pro_engine.n_clusters,
+                    'skills': len(self.ultra_pro_engine.mlb.classes_)
+                }
             }
             
             with open(self.training_meta_file, 'w') as f:
                 json.dump(meta, f, indent=2)
             
-            print("\n✅ Model trained successfully!")
+            print("\nBoth models trained successfully!")
             print(f"   Total jobs: {len(all_jobs)}")
-            print(f"   Skills: {len(self.engine.mlb.classes_)}")
-            print(f"   Clusters: {self.engine.n_clusters}")
+            print(f"   PRO: {self.pro_engine.n_clusters} clusters, {len(self.pro_engine.mlb.classes_)} skills")
+            print(f"   ULTRA PRO: {self.ultra_pro_engine.n_clusters} clusters, {len(self.ultra_pro_engine.mlb.classes_)} skills")
             
             return True
             
         except Exception as e:
-            print(f"\n❌ Error training model: {e}")
+            print(f"\n❌ Error training models: {e}")
             import traceback
             traceback.print_exc()
             return False
@@ -198,15 +231,17 @@ class ModelManager:
         try:
             from .models import UserSkill
             user_skills = UserSkill.objects.filter(user_id=user_id).select_related('skill')
-            return [us.skill.name.lower() for us in user_skills]
+            skills = [us.skill.name.lower() for us in user_skills]
+            if not skills:
+                print(f"⚠ User {user_id} has no skills")
+            return skills if skills else []
         except Exception as e:
-            # If user has no skills or table doesn't exist
             print(f"⚠ Could not get user skills: {e}")
             return []
     
     def recommend_for_user(self, user_id, top_n=10):
-        """Get recommendations for a specific user - STRICT subscription check"""
-        # First, check user subscription
+        """Get recommendations based on user's subscription level"""
+        # Check user subscription
         try:
             from .models import User
             user = User.objects.get(id=user_id)
@@ -227,13 +262,11 @@ class ModelManager:
                 'recommendations': []
             }
         
-        # Only proceed if user has pro/ultra_pro subscription
-        
-        # Ensure model is loaded/trained
-        if not self.engine:
-            if not self.train_or_load_model():
+        # Ensure models are loaded
+        if not self.pro_engine or not self.ultra_pro_engine:
+            if not self.train_or_load_models():
                 return {
-                    'error': 'Model not available',
+                    'error': 'Models not available',
                     'recommendations': []
                 }
         
@@ -241,28 +274,76 @@ class ModelManager:
         user_skills = self.get_user_skills(user_id)
         
         if not user_skills:
-            # If user has no skills, use most common skills from dataset
-            user_skills = self.get_most_common_skills(top_n=5)
-            print(f"⚠ User has no skills, using common skills: {user_skills}")
+            # Get common skills from database jobs
+            user_skills = self._get_common_skills_from_db_jobs()
+            print(f"⚠ User has no skills, using common database skills: {user_skills}")
         
-        # Get recommendations
-        results = self.engine.recommend(user_skills, top_n=top_n)
-        
-        # Subscription filtering (redundant but safe)
-        if active_level in ['pro', 'ultra_pro']:
-            return results
+        # Get recommendations based on subscription level
+        if active_level == 'ultra_pro':
+            # ULTRA PRO users get advanced recommendations
+            print(f"🌟 Generating ULTRA PRO recommendations for user {user_id}")
+            results = self.ultra_pro_engine.recommend_ultra_pro(
+                user_skills, 
+                top_n=top_n,
+                filter_source='database'
+            )
+        elif active_level == 'pro':
+            # PRO users get basic recommendations
+            print(f"🔵 Generating PRO recommendations for user {user_id}")
+            results = self.pro_engine.recommend(
+                user_skills, 
+                top_n=top_n,
+                filter_source='database'
+            )
         else:
-            # This should never be reached due to initial check, but just in case
+            # Should never reach here due to earlier check
             return {
                 'error': 'Subscription required',
-                'message': 'You need a Pro or Ultra Pro subscription to access job recommendations.',
+                'message': 'You need a Pro or Ultra Pro subscription.',
                 'recommendations': []
             }
+        
+        # Add subscription level to results
+        results['subscription_level'] = active_level
+        results['user_skills_used'] = user_skills
+        
+        # Debug info
+        db_jobs_count = len([j for j in self.pro_engine.jobs_data if j.get('id', 0) > 0])
+        print(f"   User skills: {user_skills}")
+        print(f"   Total jobs in model: {len(self.pro_engine.jobs_data)}")
+        print(f"   Database jobs (positive IDs): {db_jobs_count}")
+        print(f"   Recommendations returned: {len(results.get('recommendations', []))}")
+        
+        # Show database job details for debugging
+        if db_jobs_count > 0:
+            print(f"   Sample database job IDs: {[j['id'] for j in self.pro_engine.jobs_data if j.get('id', 0) > 0][:5]}")
+        
+        return results
+    
+    def _get_common_skills_from_db_jobs(self):
+        """Get most common skills from database jobs as fallback"""
+        if not self.pro_engine or not self.pro_engine.jobs_data:
+            return ['python', 'javascript', 'docker']
+        
+        from collections import Counter
+        skill_counter = Counter()
+        
+        # Count skills only from database jobs
+        for job in self.pro_engine.jobs_data:
+            if job.get('source') == 'database':
+                skill_counter.update(job.get('skills', []))
+        
+        # Return top 3 most common skills
+        if skill_counter:
+            common_skills = [skill for skill, count in skill_counter.most_common(3)]
+            return common_skills
+        else:
+            return ['python', 'javascript', 'docker']
     
     def force_retrain(self):
-        """Force retraining of the model"""
-        print("\n🔄 Forcing model retraining...")
-        return self.retrain_model()
+        """Force retraining of both models"""
+        print("\n🔄 Forcing models retraining...")
+        return self.retrain_models()
 
 # Global model manager instance
 model_manager = ModelManager()

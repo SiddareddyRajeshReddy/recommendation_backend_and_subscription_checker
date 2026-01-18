@@ -1,7 +1,14 @@
 {
-  "last_trained": "2025-12-25T21:46:28.733926",
-  "total_training_jobs": 250,
-  "n_clusters": 10,
+  "last_trained": "2025-12-29T09:52:23.484016",
+  "total_training_jobs": 300,
   "dataset_jobs": 250,
-  "database_jobs": 0
+  "database_jobs": 50,
+  "pro_model": {
+    "n_clusters": 8,
+    "skills": 43
+  },
+  "ultra_pro_model": {
+    "n_clusters": 10,
+    "skills": 43
+  }
 }
